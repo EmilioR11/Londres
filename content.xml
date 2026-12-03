@@ -1,0 +1,836 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>base</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>20260510014031X84XZ2</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>20260510014031QJDJF9</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>4.0.6</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>Londres</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>base</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.6</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1796315130488</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_passScore</key>
+    <value>5</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_passScoreEveryActivity</key>
+    <value>false</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>c380f0ac-acdc-4730-950d-29a8c1755464</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Introducción</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Introducción</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Introducción</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Introducción</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleHtml</key>
+      <value></value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>description</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>c380f0ac-acdc-4730-950d-29a8c1755464</odePageId>
+      <odeBlockId>block-mwxhgptp-ma7czv9kq</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>c380f0ac-acdc-4730-950d-29a8c1755464</odePageId>
+          <odeBlockId>block-mwxhgptp-ma7czv9kq</odeBlockId>
+          <odeIdeviceId>idevice-1795693362108-avwqxa7ce</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h1 style="text-align: center;">Londres</h1>
+<p> <img src="{{context_path}}/content/resources/blobid0.jpg" width="326" height="197" alt="" style="display: block; margin-left: auto; margin-right: auto;" /></p>
+<p><br /></p>
+<p>En esta página encontraras una guía informativa de Londres. Perfecta si piensas ir de visita o simplemente aprender más sobre la historia de la ciudad.</p>
+<p><br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1795693362108-avwqxa7ce","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h1 style=\"text-align: center;\">Londres</h1>\n<p> <img src=\"{{context_path}}/content/resources/blobid0.jpg\" width=\"326\" height=\"197\" alt=\"\" style=\"display: block; margin-left: auto; margin-right: auto;\" /></p>\n<p><br /></p>\n<p>En esta página encontraras una guía informativa de Londres. Perfecta si piensas ir de visita o simplemente aprender más sobre la historia de la ciudad.</p>\n<p><br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>c380f0ac-acdc-4730-950d-29a8c1755464</odePageId>
+      <odeBlockId>block-mwxhpg0j-ogv58p43e</odeBlockId>
+      <blockName>Índice de la página</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>c380f0ac-acdc-4730-950d-29a8c1755464</odePageId>
+          <odeBlockId>block-mwxhpg0j-ogv58p43e</odeBlockId>
+          <odeIdeviceId>idevice-1795693769299-equwg6a3f</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h3><span style="color: #e67e23;">Contenido:</span></h3>
+<ul>
+<li style="text-align: center;" title=""><a href="exe-node:page-mwxhmu3o-5d7riyuzx">Breve introducción a la historia de Londres</a></li>
+<li style="text-align: center;" title=""><a href="exe-node:page-mwxi3jap-yejz5aimz" title="">Sitios que visitar</a></li>
+<li style="text-align: center;" title=""><a href="exe-node:page-mwxi3pnc-ha2j69uxg" title="">Alojamiento y restaurantes</a></li>
+<li style="text-align: center;" title=""><a href="exe-node:page-mwxi3t9c-l5dgyqur4" title="">Consejos para tu visita</a></li>
+</ul>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1795693769299-equwg6a3f","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h3><span style=\"color: #e67e23;\">Contenido:</span></h3>\n<ul>\n<li style=\"text-align: center;\" title=\"\"><a href=\"exe-node:page-mwxhmu3o-5d7riyuzx\">Breve introducción a la historia de Londres</a></li>\n<li style=\"text-align: center;\" title=\"\"><a href=\"exe-node:page-mwxi3jap-yejz5aimz\" title=\"\">Sitios que visitar</a></li>\n<li style=\"text-align: center;\" title=\"\"><a href=\"exe-node:page-mwxi3pnc-ha2j69uxg\" title=\"\">Alojamiento y restaurantes</a></li>\n<li style=\"text-align: center;\" title=\"\"><a href=\"exe-node:page-mwxi3t9c-l5dgyqur4\" title=\"\">Consejos para tu visita</a></li>\n</ul>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mwxhmu3o-5d7riyuzx</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>La historia de Londres</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>La historia de Londres</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>La historia de Londres</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>La historia de Londres</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleHtml</key>
+      <value>historia</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>description</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mwxhmu3o-5d7riyuzx</odePageId>
+      <odeBlockId>block-mwxihv4w-1uzbbruo3</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mwxhmu3o-5d7riyuzx</odePageId>
+          <odeBlockId>block-mwxihv4w-1uzbbruo3</odeBlockId>
+          <odeIdeviceId>idevice-1795695095263-7pptsouys</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>La historia de Londres, capital de Inglaterra y del Reino Unido, se remonta a más de 2000 años. Con el paso del tiempo, Londres se ha erigido como una de las principales capitales financieras y culturales a nivel mundial. Asimismo, ha superado plagas, incendios, conflictos civiles, bombardeos aéreos, atentados terroristas y diferentes disturbios.</p>
+<p>Sin embargo, su historia es tan extensa que tardaríamos mucho en explicarla toda, por eso solo veremos los puntos más importantes</p>
+<p></p>
+<p>Londres fue fundada por los romanos en el 43 d.C. y ha vivido muchas cosas, logró ser un imperio mundial en la época de las colonizaciones y fue donde nació la Revolución Industrial, es por eso que a lo largo de la historia ha sido una ciudad de gran importancia.</p>
+<p>En cuanto a eventos trágicos, el más importante ocurrió en 1666, la ciudad de Londres ardió en llamas, afortunadamente lograron recuperarse con el tiempo.</p>
+<p></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1795695095263-7pptsouys","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>La historia de Londres, capital de Inglaterra y del Reino Unido, se remonta a más de 2000 años. Con el paso del tiempo, Londres se ha erigido como una de las principales capitales financieras y culturales a nivel mundial. Asimismo, ha superado plagas, incendios, conflictos civiles, bombardeos aéreos, atentados terroristas y diferentes disturbios.</p>\n<p>Sin embargo, su historia es tan extensa que tardaríamos mucho en explicarla toda, por eso solo veremos los puntos más importantes</p>\n<p></p>\n<p>Londres fue fundada por los romanos en el 43 d.C. y ha vivido muchas cosas, logró ser un imperio mundial en la época de las colonizaciones y fue donde nació la Revolución Industrial, es por eso que a lo largo de la historia ha sido una ciudad de gran importancia.</p>\n<p>En cuanto a eventos trágicos, el más importante ocurrió en 1666, la ciudad de Londres ardió en llamas, afortunadamente lograron recuperarse con el tiempo.</p>\n<p></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mwxhmu3o-5d7riyuzx</odePageId>
+      <odeBlockId>block-mwyqsc8w-w1ryj16fz</odeBlockId>
+      <blockName>Fotos de la historia</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mwxhmu3o-5d7riyuzx</odePageId>
+          <odeBlockId>block-mwyqsc8w-w1ryj16fz</odeBlockId>
+          <odeIdeviceId>idevice-1795769487103-6zizfvmzh</odeIdeviceId>
+          <odeIdeviceTypeName>image-gallery</odeIdeviceTypeName>
+          <htmlView><![CDATA[<!-- Idevice Example template start -->
+<div class="exe-image-gallery-template">
+  <!-- Idevice content start -->
+  
+            <div class="imageGallery-IDevice">
+                <div class="imageGallery-body"><div id="imageContainer_0" class="imageContainer"> <a idevice-id="idevice-1795769487103-6zizfvmzh" title="La Londres romana" href="{{context_path}}/content/resources/londinium.jfif" class="imageLink">  <div class="imageElement">   <img src="{{context_path}}/content/resources/londinium.jfif" height="128" width="128" title="La Londres romana" alt="La Londres romana" titlelink="" author="" authorlink="" license="" licenselink=""/>  </div> </a></div><div id="imageContainer_1" class="imageContainer"> <a idevice-id="idevice-1795769487103-6zizfvmzh" title="" href="{{context_path}}/content/resources/mapa-del-imperio-britanico.png" class="imageLink">  <div class="imageElement">   <img src="{{context_path}}/content/resources/mapa-del-imperio-britanico.png" height="128" width="128" title="" alt="" titlelink="" author="" authorlink="" license="" licenselink=""/>  </div> </a></div><div id="imageContainer_2" class="imageContainer"> <a idevice-id="idevice-1795769487103-6zizfvmzh" title="El incendio de Londres" href="{{context_path}}/content/resources/gran-incendio-de-londres.webp" class="imageLink">  <div class="imageElement">   <img src="{{context_path}}/content/resources/gran-incendio-de-londres.webp" height="128" width="128" title="El incendio de Londres" alt="El incendio de Londres" titlelink="" author="" authorlink="" license="" licenselink=""/>  </div> </a></div><div id="imageContainer_3" class="imageContainer"> <a idevice-id="idevice-1795769487103-6zizfvmzh" title="La revolución industrial" href="{{context_path}}/content/resources/ancoats-in-the-1870s.webp" class="imageLink">  <div class="imageElement">   <img src="{{context_path}}/content/resources/ancoats-in-the-1870s.webp" height="128" width="128" title="La revolución industrial" alt="La revolución industrial" titlelink="" author="" authorlink="" license="" licenselink=""/>  </div> </a></div><div id="imageContainer_4" class="imageContainer"> <a idevice-id="idevice-1795769487103-6zizfvmzh" title="Londres en la actualidad" href="{{context_path}}/content/resources/London_Skyline_(125508655).jpeg.webp" class="imageLink">  <div class="imageElement">   <img src="{{context_path}}/content/resources/London_Skyline_(125508655).jpeg.webp" height="128" width="128" title="Londres en la actualidad" alt="Londres en la actualidad" titlelink="" author="" authorlink="" license="" licenselink=""/>  </div> </a></div>
+                </div>
+            </div>
+  <!-- Idevice content end -->
+</div>
+<!-- Idevice Example template end -->]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1795769487103-6zizfvmzh","img_0":{"img":"{{context_path}}/content/resources/londinium.jfif","thumbnail":"{{context_path}}/content/resources/londinium.jfif","title":"La Londres romana","linktitle":"","author":"","linkauthor":"","license":""},"img_1":{"img":"{{context_path}}/content/resources/mapa-del-imperio-britanico.png","thumbnail":"{{context_path}}/content/resources/mapa-del-imperio-britanico.png","title":"","linktitle":"","author":"","linkauthor":"","license":""},"img_2":{"img":"{{context_path}}/content/resources/gran-incendio-de-londres.webp","thumbnail":"{{context_path}}/content/resources/gran-incendio-de-londres.webp","title":"El incendio de Londres","linktitle":"","author":"","linkauthor":"","license":""},"img_3":{"img":"{{context_path}}/content/resources/ancoats-in-the-1870s.webp","thumbnail":"{{context_path}}/content/resources/ancoats-in-the-1870s.webp","title":"La revolución industrial","linktitle":"","author":"","linkauthor":"","license":""},"img_4":{"img":"{{context_path}}/content/resources/London_Skyline_(125508655).jpeg.webp","thumbnail":"{{context_path}}/content/resources/London_Skyline_(125508655).jpeg.webp","title":"Londres en la actualidad","linktitle":"","author":"","linkauthor":"","license":""}}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mwxi3jap-yejz5aimz</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Qué ver</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Qué ver</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Qué ver</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mwxi3jap-yejz5aimz</odePageId>
+      <odeBlockId>block-mwyqywe8-kqo6yj2u1</odeBlockId>
+      <blockName>Los principales monumentos</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mwxi3jap-yejz5aimz</odePageId>
+          <odeBlockId>block-mwyqywe8-kqo6yj2u1</odeBlockId>
+          <odeIdeviceId>idevice-1795769793151-374d5udfj</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h1 style="text-align: center;"><span style="color: #000000;">Top 3 cosas que ver</span></h1>
+<h2 style="text-align: center;"><span style="color: #000000;">1 - El Big Ben</span></h2>
+<p style="text-align: center;"><span style="color: #000000;">  <img src="https://eaqxr36k8gu.exactdn.com/wp-content/uploads/2023/08/Big-Ben-Londres.jpg" width="1172" height="782" alt="" style="display: block; margin-left: auto; margin-right: auto;" /><br style="clear: both;" />Este es uno de los monumentos más emblemáticos de Londres, una torre del reloj de más de 200 años a la que, si no lo sabías, puedes entrar dentro con una reserva.</span></p>
+<h2 style="text-align: center;"><span style="color: #000000;">2 - Catedral de St. Paul</span></h2>
+<p><span style="color: #000000;"><img src="https://eaqxr36k8gu.exactdn.com/wp-content/uploads/2023/08/Catedral-St-Paul-Londres.jpg" width="1000" height="696" alt="" style="display: block; margin-left: auto; margin-right: auto;" /></span></p>
+<p></p>
+<p style="text-align: center;"><span style="color: #000000;">Si te gusta visitar iglesias y lugares sagrados, o simplemente lugares que te hagan sentir pequeño debido a su gran tamaño,</span></p>
+<p style="text-align: center;"><span style="color: #000000;">debes visitar esta catedral de más de 100 metros de altura.</span></p>
+<h2 style="text-align: center;"><span style="color: #000000;">3 - Palacio de Buckingham</span></h2>
+<p><img src="https://eaqxr36k8gu.exactdn.com/wp-content/uploads/2020/12/buckingham-palace-londres.jpg" width="1000" height="664" alt="" style="display: block; margin-left: auto; margin-right: auto;" /><br /></p>
+<p style="text-align: center;">Aquí ocurre el famoso cambio de guardia, si piensas verlo, asegurate de ser puntual y consultar cambios de horario en la página web.</p>
+<p style="text-align: center;"><a href="https://www.householddivision.org.uk/changing-the-guard-calendar" title="">Pincha aquí para ir a la web de los horarios</a></p>
+<h3 style="text-align: center;"></h3>
+<p style="text-align: center;"></p>
+<p></p>
+<p></p>
+<p></p>
+<p></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1795769793151-374d5udfj","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h1 style=\"text-align: center;\"><span style=\"color: #000000;\">Top 3 cosas que ver</span></h1>\n<h2 style=\"text-align: center;\"><span style=\"color: #000000;\">1 - El Big Ben</span></h2>\n<p style=\"text-align: center;\"><span style=\"color: #000000;\">  <img src=\"https://eaqxr36k8gu.exactdn.com/wp-content/uploads/2023/08/Big-Ben-Londres.jpg\" width=\"1172\" height=\"782\" alt=\"\" style=\"display: block; margin-left: auto; margin-right: auto;\" /><br style=\"clear: both;\" />Este es uno de los monumentos más emblemáticos de Londres, una torre del reloj de más de 200 años a la que, si no lo sabías, puedes entrar dentro con una reserva.</span></p>\n<h2 style=\"text-align: center;\"><span style=\"color: #000000;\">2 - Catedral de St. Paul</span></h2>\n<p><span style=\"color: #000000;\"><img src=\"https://eaqxr36k8gu.exactdn.com/wp-content/uploads/2023/08/Catedral-St-Paul-Londres.jpg\" width=\"1000\" height=\"696\" alt=\"\" style=\"display: block; margin-left: auto; margin-right: auto;\" /></span></p>\n<p></p>\n<p style=\"text-align: center;\"><span style=\"color: #000000;\">Si te gusta visitar iglesias y lugares sagrados, o simplemente lugares que te hagan sentir pequeño debido a su gran tamaño,</span></p>\n<p style=\"text-align: center;\"><span style=\"color: #000000;\">debes visitar esta catedral de más de 100 metros de altura.</span></p>\n<h2 style=\"text-align: center;\"><span style=\"color: #000000;\">3 - Palacio de Buckingham</span></h2>\n<p><img src=\"https://eaqxr36k8gu.exactdn.com/wp-content/uploads/2020/12/buckingham-palace-londres.jpg\" width=\"1000\" height=\"664\" alt=\"\" style=\"display: block; margin-left: auto; margin-right: auto;\" /><br /></p>\n<p style=\"text-align: center;\">Aquí ocurre el famoso cambio de guardia, si piensas verlo, asegurate de ser puntual y consultar cambios de horario en la página web.</p>\n<p style=\"text-align: center;\"><a href=\"https://www.householddivision.org.uk/changing-the-guard-calendar\" title=\"\">Pincha aquí para ir a la web de los horarios</a></p>\n<h3 style=\"text-align: center;\"></h3>\n<p style=\"text-align: center;\"></p>\n<p></p>\n<p></p>\n<p></p>\n<p></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mwxi3pnc-ha2j69uxg</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Acomodación</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Acomodación</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Acomodación</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mwxi3pnc-ha2j69uxg</odePageId>
+      <odeBlockId>block-mx7ifrtp-gagwf1awm</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mwxi3pnc-ha2j69uxg</odePageId>
+          <odeBlockId>block-mx7ifrtp-gagwf1awm</odeBlockId>
+          <odeIdeviceId>idevice-1796299659420-srnq849w3</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h1 style="text-align: center;">Hoteles</h1>
+<h2 style="text-align: center;"> <img src="https://images.openai.com/static-rsc-4/odP0LpuPsi0ZveCbjjHC6MsS_vTljbc5ITZ3NALEdfc1vrEJr4BFMUNpJt1atxLU8eff2cb5PumHTnQgP_uddHIK0p5IXBEp398Pca3QNp7hWXBsMLJNaJQT3OtYyqRbo9vZW12gqXILVERdCVFcU4BW2tAbHy_-U0lTH4V3WLcIDJgR2u7LVGSlXAdUZrir?purpose=fullsize" width="516" height="516" alt="" /></h2>
+<p style="text-align: center;">The Ritz: Caro, lujoso y en el centro de la ciudad</p>
+<p style="text-align: center;"><img src="https://images.openai.com/static-rsc-4/KkIydzRAE8sZNHU9b5FXQZbFGiUt9KYM5cGshBS97Rh5CHzrmzG3lw1q_tiwybtkh8WgTTN_PNpxD13UpnVdAp8Aoe9V7Q6GBd7Jey7YGbhGpEIshLZXhac941kXFEpyZIHLAFpKfEBKSkBVVUJOzqgEMa8YpE96R2fdBDXlRxrXPRrAhTIEeUFD8f2_QZGE?purpose=fullsize" width="544" height="544" alt="" /></p>
+<p style="text-align: center;">The Londoner: Precio medio pero aún así ofrece un muy buen servicio</p>
+<p style="text-align: center;"><img src="https://images.openai.com/static-rsc-4/UA2yRDNCR2zNU5Qbxyhfo5WNsNeDi0wKitmwIaB10bMj00uJUhpYUne-IWyvZhRyow3qmslg_XPrX-mIE_Zoyb5lYeyihQeOLAOj4e2PeuJ_TyFt2qWzdHHQGnaVALWDmGqY8qx7dAL2GDi0B4iK1vrx63H60wh2h5TWkK5o2sdQPqBeBIAOfVvR09za06Og?purpose=fullsize" width="634" height="572" alt="" /></p>
+<p style="text-align: center;">YHA London central: Más económico, comidas no incluidas pero está en el centro de la ciudad</p>
+<h1 style="text-align: center;">Comida</h1>
+<p style="text-align: center;">Entre la comida más tradicional de Londres tenemos el desayuno inglés y el Fish and Chips,</p>
+<p style="text-align: center;">recomiendo probarlos si tienes la oportunidad.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1796299659420-srnq849w3","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h1 style=\"text-align: center;\">Hoteles</h1>\n<h2 style=\"text-align: center;\"> <img src=\"https://images.openai.com/static-rsc-4/odP0LpuPsi0ZveCbjjHC6MsS_vTljbc5ITZ3NALEdfc1vrEJr4BFMUNpJt1atxLU8eff2cb5PumHTnQgP_uddHIK0p5IXBEp398Pca3QNp7hWXBsMLJNaJQT3OtYyqRbo9vZW12gqXILVERdCVFcU4BW2tAbHy_-U0lTH4V3WLcIDJgR2u7LVGSlXAdUZrir?purpose=fullsize\" width=\"516\" height=\"516\" alt=\"\" /></h2>\n<p style=\"text-align: center;\">The Ritz: Caro, lujoso y en el centro de la ciudad</p>\n<p style=\"text-align: center;\"><img src=\"https://images.openai.com/static-rsc-4/KkIydzRAE8sZNHU9b5FXQZbFGiUt9KYM5cGshBS97Rh5CHzrmzG3lw1q_tiwybtkh8WgTTN_PNpxD13UpnVdAp8Aoe9V7Q6GBd7Jey7YGbhGpEIshLZXhac941kXFEpyZIHLAFpKfEBKSkBVVUJOzqgEMa8YpE96R2fdBDXlRxrXPRrAhTIEeUFD8f2_QZGE?purpose=fullsize\" width=\"544\" height=\"544\" alt=\"\" /></p>\n<p style=\"text-align: center;\">The Londoner: Precio medio pero aún así ofrece un muy buen servicio</p>\n<p style=\"text-align: center;\"><img src=\"https://images.openai.com/static-rsc-4/UA2yRDNCR2zNU5Qbxyhfo5WNsNeDi0wKitmwIaB10bMj00uJUhpYUne-IWyvZhRyow3qmslg_XPrX-mIE_Zoyb5lYeyihQeOLAOj4e2PeuJ_TyFt2qWzdHHQGnaVALWDmGqY8qx7dAL2GDi0B4iK1vrx63H60wh2h5TWkK5o2sdQPqBeBIAOfVvR09za06Og?purpose=fullsize\" width=\"634\" height=\"572\" alt=\"\" /></p>\n<p style=\"text-align: center;\">YHA London central: Más económico, comidas no incluidas pero está en el centro de la ciudad</p>\n<h1 style=\"text-align: center;\">Comida</h1>\n<p style=\"text-align: center;\">Entre la comida más tradicional de Londres tenemos el desayuno inglés y el Fish and Chips,</p>\n<p style=\"text-align: center;\">recomiendo probarlos si tienes la oportunidad.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mwxi3t9c-l5dgyqur4</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Consejos</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Consejos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Consejos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mwxi3t9c-l5dgyqur4</odePageId>
+      <odeBlockId>block-mx7in0q7-s5u7k2ebx</odeBlockId>
+      <blockName>Nuestras recomendaciones</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mwxi3t9c-l5dgyqur4</odePageId>
+          <odeBlockId>block-mx7in0q7-s5u7k2ebx</odeBlockId>
+          <odeIdeviceId>idevice-1796299997550-gg7wxxpap</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h1 style="text-align: center;">Consejos</h1>
+<ol>
+<li style="text-align: left;">Espera frío y lluvia: Deberías llevar abrigo y un paraguas fácil de llevar encima.</li>
+<li style="text-align: left;">Utiliza el transporte público: Londres es una ciudad grande, usar el metro puede ser la mejor opción.</li>
+<li style="text-align: left;">Reserva con antelación: Londres tiene un gran número de turistas, no des por sentado que va a haber sitio para ti si no reservas</li>
+</ol>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1796299997550-gg7wxxpap","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h1 style=\"text-align: center;\">Consejos</h1>\n<ol>\n<li style=\"text-align: left;\">Espera frío y lluvia: Deberías llevar abrigo y un paraguas fácil de llevar encima.</li>\n<li style=\"text-align: left;\">Utiliza el transporte público: Londres es una ciudad grande, usar el metro puede ser la mejor opción.</li>\n<li style=\"text-align: left;\">Reserva con antelación: Londres tiene un gran número de turistas, no des por sentado que va a haber sitio para ti si no reservas</li>\n</ol>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mwxi3t9c-l5dgyqur4</odePageId>
+      <odeBlockId>block-mx7irk0a-ktmvzjzbe</odeBlockId>
+      <blockName>Formulario de sugerencias</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mwxi3t9c-l5dgyqur4</odePageId>
+          <odeBlockId>block-mx7irk0a-ktmvzjzbe</odeBlockId>
+          <odeIdeviceId>idevice-1796300209161-20jqkv9qi</odeIdeviceId>
+          <odeIdeviceTypeName>form</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-form-container">
+  <div class="game-evaluation-ids js-hidden" data-id="idevice-1796300209161-20jqkv9qi" data-evaluationb="false" data-evaluationid="070c0ab5-1b19-4ef8-b805-43c8a6498d6d"></div>
+            <div id="frmMainContainer-idevice-1796300209161-20jqkv9qi" class="form-IDevice" data-id="idevice-1796300209161-20jqkv9qi">
+                <div class="form-Data js-hidden">{}</div>
+                <div class="form-instructions"><p>Responde a las preguntas del cuestionario</p></div>
+                <div class="FRMP-GameScoreBoard" style="display:none;">
+                    <div>
+                        <strong><span class="sr-av">Tiempo por pregunta:</span></strong>
+                        <span id="frmPTime-idevice-1796300209161-20jqkv9qi">00:00</span>
+                    </div>
+                </div>
+                <div class="FRMP-StartGame" id="frmStartGameDiv-idevice-1796300209161-20jqkv9qi" style="display:none;">
+                      <button  id="frmStartGame-idevice-1796300209161-20jqkv9qi" type="button" class="btn btn-primary">Pulsa aquí para empezar</button>
+                </div>
+                <div class="form-body" id="frmBody-idevice-1796300209161-20jqkv9qi" style="display:block;">
+                    <div class="FRMP-Questions">
+                        <div id="form-questions-idevice-1796300209161-20jqkv9qi" > </div>
+                        <div id="frmCover-idevice-1796300209161-20jqkv9qi" class="FRMP-Cover"> </div>
+                    </div>
+                    <div id="resultsContainer-idevice-1796300209161-20jqkv9qi" class="form-results-container inline">
+                        <div id="form-score-idevice-1796300209161-20jqkv9qi" class="score-text">Puntuación.</div>
+                        <div id="form-result-test-idevice-1796300209161-20jqkv9qi" class="score-text phrase-score"></div>
+                    </div>
+                    <div class="form-buttons-container inline">
+                        <input id="form-button-check-idevice-1796300209161-20jqkv9qi" class="btn btn-primary" type="button" value="Enviar"
+                            data-id="idevice-1796300209161-20jqkv9qi" />
+                        <input id="form-button-reset-idevice-1796300209161-20jqkv9qi" type="button" value="Reiniciar"
+                            data-id="idevice-1796300209161-20jqkv9qi" class="btn btn-primary"  style="display:none" />
+                        <input id="form-button-show-answers-idevice-1796300209161-20jqkv9qi" class="btn btn-primary" type="button" value="Mostrar respuestas"
+                            data-id="idevice-1796300209161-20jqkv9qi" style="display: " />
+
+                    </div>
+                </div>
+                <div class="Games-BottonContainer d-flex align-items-center justify-content-end mx-auto p-0 w-100"></div>
+                
+            </div>
+            <div class="questionsMedia" style="display:none"></div>
+            
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1796300209161-20jqkv9qi","evaluation":false,"evaluationID":"070c0ab5-1b19-4ef8-b805-43c8a6498d6d","passScoreMode":"global","passScoreCustom":5,"repeatActivity":true,"isScorm":0,"textButtonScorm":"Guardar la puntuación","weighted":100,"msgs":{"msgScoreScorm":"La puntuación no se puede guardar porque esta página no forma parte  de un paquete SCORM.","msgYouScore":"Tu puntuación es","msgEndGameScore":"Comience la partida antes de guardar la puntuación.","msgScore":"Puntuación","msgWeight":"Peso","msgYouLastScore":"La última puntuación guardada es","msgOnlySaveScore":"¡Solo puede guardar la puntuación una vez!","msgOnlySave":"Solo puede guardar una vez","msgOnlySaveAuto":"Su puntuación se guardará después de cada pregunta. Solo puede jugar una vez.","msgSaveAuto":"Su puntuación se guardará automáticamente después de cada pregunta.","msgSeveralScore":"Puede guardar la puntuación tantas veces como quiera","msgPlaySeveralTimes":"Puede realizar esta actividad cuantas veces quiera","msgActityComply":"Ya ha realizado esta actividad.","msgUncompletedActivity":"Actividad no completada","msgSuccessfulActivity":"Actividad superada. Puntuación: %s","msgUnsuccessfulActivity":"Actividad no superada. Puntuación: %s","msgPassScore":"Puntuación mínima necesaria para aprobar esta actividad: %s","msgTypeGame":"Formulario","msgStartGame":"Pulsa aquí para empezar","msgTime":"Tiempo por pregunta","msgSaveScore":"Guardar la puntuación","msgResult":"Resultado","msgCheck":"Enviar","msgReset":"Reiniciar","msgShowAnswers":"Mostrar respuestas","msgTestResultPass":"¡Felicidades! Has pasado la prueba","msgTestResultNotPass":"Lo siento. Has fallado la prueba","msgTrueFalseHelp":"Di si la afirmación es verdadera o falsa","msgDropdownHelp":"Elige la respuesta correcta entre las opciones propuestas","msgFillHelp":"Rellena los espacios en blanco con la palabra apropiada","msgSingleSelectionHelp":"Opción múltiple con solo una respuesta correcta","msgMultipleSelectionHelp":"Opción múltiple con varias respuestas correctas","msgPlayStart":"Pulsa aquí para empezar","msgTrue":"Verdadero","msgFalse":"Falso","msgNext":"Siguiente","msgPrevious":"Anterior","msgSuggestion":"Sugerencia","msgOk":"Correcto","msgKO":"Incorrecto","msgHide":"Ocultar"},"id":"idevice-1796300209161-20jqkv9qi","questionsRandom":false,"percentageQuestions":"100","time":"0","eXeFormInstructions":"<p>Responde a las preguntas del cuestionario</p>","questionsData":[{"id":"1796300248094-V3KOK","activityType":"fill","baseText":"<p>¿Conoces algún restaurante, hotel o lugar que quieras compartir?</p>","feedbackRight":"","feedbackWrong":"","suggestion":"","wrongAnswersValue":"","selectionType":"single","answers":[],"answer":"1","capitalization":false,"strict":false,"order":0,"customScore":1,"time":0},{"id":"1796300327633-809XF","activityType":"fill","baseText":"<p>¿Tienes alguna recomendación, pensamiento o comentario que quieras hacernos llegar?</p>","feedbackRight":"","feedbackWrong":"","suggestion":"","wrongAnswersValue":"","selectionType":"single","answers":[],"answer":"1","capitalization":true,"strict":true,"order":0,"customScore":1,"time":0},{"id":"1796300382071-KT3RJ","activityType":"selection","baseText":"<p>¿Cómo calificarías esta guía del 1 al 5?</p>","feedbackRight":"","feedbackWrong":"","suggestion":"","wrongAnswersValue":"","selectionType":"single","answers":[[false,"1"],[false,"2"],[false,"3"],[false,"4"],[true,"5"]],"answer":"1","capitalization":false,"strict":false,"order":0,"customScore":1,"time":0}],"addBtnAnswers":true,"eXeIdeviceTextAfter":"","showSlider":false}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
